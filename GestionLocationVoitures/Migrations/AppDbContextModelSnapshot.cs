@@ -31,6 +31,10 @@ namespace GestionLocationVoitures.Migrations
                         .IsRequired()
                         .HasColumnType("TEXT");
 
+                    b.Property<string>("MotDePasseHash")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
                     b.Property<string>("Nom")
                         .IsRequired()
                         .HasColumnType("TEXT");
@@ -59,6 +63,10 @@ namespace GestionLocationVoitures.Migrations
                         .HasColumnType("INTEGER");
 
                     b.Property<string>("Email")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("MotDePasseHash")
                         .IsRequired()
                         .HasColumnType("TEXT");
 

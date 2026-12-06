@@ -7,6 +7,7 @@
         public string Prenom { get; set; } = string.Empty;
         public string Telephone { get; set; } = string.Empty;
         public string Email { get; set; } = string.Empty;
+        public string MotDePasseHash { get; set; } = string.Empty;
 
         protected Personne() { }
 
